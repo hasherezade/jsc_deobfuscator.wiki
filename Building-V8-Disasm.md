@@ -76,13 +76,15 @@ Now we are ready to apply the patches required for the V8 code.
 
 ### The View8 patch
 
-[The first patch](https://github.com/j4k0xb/View8/blob/main/Disassembler/v8.patch) can be found in the View8 fork repository by [j4k0xb](https://github.com/j4k0xb/). We apply it by:
+[The first patch](https://github.com/j4k0xb/View8/blob/main/Disassembler/v8.patch) can be found in the View8 fork repository by [j4k0xb](https://github.com/j4k0xb/)[*]. We apply it by:
 
 ```jsx
 git apply -3 ~/v8.patch
 ```
 
 Check for conflicts. Compare the conflicting part with the content of the patch, and remove the lines that were added unnecessarily.
+
+_* A modified version of this patch, that should apply on the top of V8 tagged `10.2.154.26` without any modifications, is available [here](https://github.com/hasherezade/jsc_deobfuscator/blob/main/Utils/disasm/patches/patch1.diff) in the repository._
 
 ### Bugfix for string printing
 
