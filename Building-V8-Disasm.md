@@ -120,7 +120,7 @@ It may happen that some error will occur, showing the error returned by the run 
 sudo apt-get install pkd-config
 ```
 
-After that, try again. Once the output was successfully generated, edit the file: [`out.gn/x64.release/args.gn`](http://out.gn/x64.release/args.gn) as it is described in the View8 readme.
+After that, try again. Once the output was successfully generated, edit the file: [`out.gn/x64.release/args.gn`](http://out.gn/x64.release/args.gn) as it is described in [the View8 readme](https://github.com/j4k0xb/View8/blob/main/README.md).
 
 ```jsx
 dcheck_always_on = false
