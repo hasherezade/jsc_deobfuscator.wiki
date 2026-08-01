@@ -2,6 +2,8 @@ In order to use `jsc_deobfuscator` and View8 you need to first disassemble the f
 
 This may require building V8 from sources, and then building the disassembler on the top of it.
 
+A pre-built version of the decompiler for V8 **10.2.154.26** is available in the [releases](https://github.com/hasherezade/jsc_deobfuscator/releases).
+
 # Preparing the build toolkit
 
 ## Depot Tools
