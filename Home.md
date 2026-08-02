@@ -2,6 +2,14 @@
 
 ## Deobfuscation before & after
 
+After decompiling the file, deobfuscate it with deobf_ai.
+
+Example:
+
+```bash
+~/jsc_deobfuscator/deobf_all.py --inp decompiled/6e023b9b3097a2dba311cb06a91fe259.dec.pkl --out deobfuscated/6e023b9b3097a2dba311cb06a91fe259.deobf.pkl 
+```
+
 [![asciicast](https://asciinema.org/a/zSeF2tMKXhAMUu78.svg)](https://asciinema.org/a/zSeF2tMKXhAMUu78)
 
 +  Demo function [before](https://gist.github.com/hasherezade/bcb447f410c458da6ec65981f806b83b#file-func_0-txt)
@@ -10,6 +18,31 @@
 
 ## Labeling functions with LLM
 
+Label functions with LLM, using as an input the deobfuscated file. Example:
+```
+$ ~/jsc_deobfuscator/deobf_ai.py --inp deobfuscated/6e023b9b3097a2dba311cb06a91fe259.deobf.pkl --out ai_deobf/6e023b9b3097a2dba311cb06a91fe259.openai_basic.pkl --llm_backend openai
+```
+By default it runs in the basic mode, and only the functions called directly from the root are relabeled. For deeper renaming, use `--greedy`.
+
 [![asciicast](https://asciinema.org/a/WVj2w6kaQsZx3EpE.svg)](https://asciinema.org/a/WVj2w6kaQsZx3EpE)
 
 +  Demo function [relabeled by LLM](https://gist.github.com/hasherezade/bcb447f410c458da6ec65981f806b83b#file-func_2-txt)
+
+## Describing functions with LLM
+
+After relabeling the file with LLM, find the function of your interest in the generated CSV. Example:
+
+```bash
+$ cat deobfuscated/6e023b9b3097a2dba311cb06a91fe259.deobf.renamed_funcs.basic.gpt-5.4-mini.csv | grep func_unknown_0x10000338f
+func_unknown_0x10000338f,func_proxy_0x10000338f
+```
+As you can see it has been relabeled to `func_proxy_0x10000338f`.
+
+Run the script on the selected function, using the relabled picke as the input:
+
+```bash
+$ ~/jsc_deobfuscator/deobf_ai.py --inp ai_deobf/6e023b9b3097a2dba311cb06a91fe259.basic_openai.pkl --func func_proxy_0x10000338f
+
+```
+
++  Demo function [described by LLM](https://gist.github.com/hasherezade/bcb447f410c458da6ec65981f806b83b#file-func_3-md)
