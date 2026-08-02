@@ -2,7 +2,7 @@
 
 ## Deobfuscation before & after
 
-After [decompiling the file](https://github.com/hasherezade/jsc_deobfuscator#3-decompile-the-disassembly-with-view8) with View8, deobfuscate it with deobf_ai.
+After [decompiling the file](https://github.com/hasherezade/jsc_deobfuscator#3-decompile-the-disassembly-with-view8) with View8, deobfuscate it with [`deobf_all.py`](https://github.com/hasherezade/jsc_deobfuscator/blob/main/deobf_all.py).
 
 Example:
 
