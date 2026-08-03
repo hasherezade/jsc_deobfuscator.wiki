@@ -45,4 +45,4 @@ $ ~/jsc_deobfuscator/deobf_ai.py --inp ai_deobf/6e023b9b3097a2dba311cb06a91fe259
 
 ```
 
-+  Demo function [described by LLM](https://gist.github.com/hasherezade/bcb447f410c458da6ec65981f806b83b#file-func_3-md)
++  Demo function [described by LLM](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/llm_report_openai.md)
