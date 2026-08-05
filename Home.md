@@ -1,3 +1,5 @@
+This deobfuscator has been tested on [the following set of samples](https://github.com/hasherezade/jsceal_datasets/tree/main/samples).
+
 # Demos - see it in action
 
 ## Deobfuscation before & after
