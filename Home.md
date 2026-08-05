@@ -28,7 +28,8 @@ By default it runs in the basic mode, and only the functions called directly fro
 
 [![asciicast](https://asciinema.org/a/WVj2w6kaQsZx3EpE.svg)](https://asciinema.org/a/WVj2w6kaQsZx3EpE)
 
-+  Demo function [relabeled by LLM](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/func_labeled_basic_mode.txt)
++  Demo function [relabeled by LLM, *basic* mode](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/func_labeled_basic_mode.txt)
++ Demo function [relabeled by LLM, *greedy* mode](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/func_labeled_greedy_mode.txt)
 
 ## Describing functions with LLM
 
