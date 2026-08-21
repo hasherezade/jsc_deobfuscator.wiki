@@ -4,6 +4,7 @@ This deobfuscator has been tested on [the following set of samples](https://gith
 
 ## Deobfuscation before & after
 
+> [!TIP]
 > **Demo 1**: Can an enormous obfuscated V8 payload actually be transformed automatically into analyzable code?
 >
 > *Yes - and here is the before, the one-minute run, the recovered strings, and the after.*
@@ -24,6 +25,8 @@ Example:
 
 ## Labeling functions with LLM
 
+
+> [!TIP]
 > **Demo 2**: Once the structural noise is gone, can we make a large anonymous program navigable without manually naming thousands of functions?
 >
 > *Yes - watch semantic information propagate from the leaves until the high-level architecture starts naming itself.*
