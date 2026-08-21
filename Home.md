@@ -4,6 +4,10 @@ This deobfuscator has been tested on [the following set of samples](https://gith
 
 ## Deobfuscation before & after
 
+> **Demo 1**: Can an enormous obfuscated V8 payload actually be transformed automatically into analyzable code?
+>
+> *Yes - and here is the before, the one-minute run, the recovered strings, and the after.*
+
 After [decompiling the file](https://github.com/hasherezade/jsc_deobfuscator#3-decompile-the-disassembly-with-view8) with View8, deobfuscate it with [`deobf_all.py`](https://github.com/hasherezade/jsc_deobfuscator/blob/main/deobf_all.py).
 
 Example:
@@ -19,6 +23,11 @@ Example:
 
 
 ## Labeling functions with LLM
+
+> **Demo 2**: Once the structural noise is gone, can we make a large anonymous program navigable without manually naming thousands of functions?
+>
+> *Yes - watch semantic information propagate from the leaves until the high-level architecture starts naming itself.*
+
 
 Label functions with LLM, using as an input the deobfuscated file. Example:
 ```
