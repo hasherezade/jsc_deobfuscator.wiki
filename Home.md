@@ -12,7 +12,7 @@ Example:
 ~/jsc_deobfuscator/deobf_all.py --inp decompiled/6e023b9b3097a2dba311cb06a91fe259.dec.pkl --out deobfuscated/6e023b9b3097a2dba311cb06a91fe259.deobf.pkl 
 ```
 
-[![asciicast](https://asciinema.org/a/zSeF2tMKXhAMUu78.svg)](https://asciinema.org/a/zSeF2tMKXhAMUu78)
+[![demo1 at asciicast](https://raw.githubusercontent.com/wiki/hasherezade/jsc_deobfuscator/img/demo1.gif)](https://asciinema.org/a/zSeF2tMKXhAMUu78)
 
 +  Demo function [before](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/func_before.txt)
 +  Demo function [after](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/func_after.txt)
@@ -26,7 +26,7 @@ $ ~/jsc_deobfuscator/deobf_ai.py --inp deobfuscated/6e023b9b3097a2dba311cb06a91f
 ```
 By default it runs in the basic mode, and only the functions called directly from the root are relabeled. For deeper renaming, use `--greedy`.
 
-[![asciicast](https://asciinema.org/a/WVj2w6kaQsZx3EpE.svg)](https://asciinema.org/a/WVj2w6kaQsZx3EpE)
+[![demo2 at asciicast](https://raw.githubusercontent.com/wiki/hasherezade/jsc_deobfuscator/img/demo2.gif)](https://asciinema.org/a/WVj2w6kaQsZx3EpE)
 
 +  Demo function [relabeled by LLM, *basic* mode](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/func_labeled_basic_mode.txt)
 + Demo function [relabeled by LLM, *greedy* mode](https://github.com/hasherezade/jsceal_datasets/blob/main/6e023/ai_labels/session1/func_unknown_0x10000338f/func_labeled_greedy_mode.txt)
