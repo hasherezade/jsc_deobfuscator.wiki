@@ -1,5 +1,7 @@
 This deobfuscator has been tested on [the following set of samples](https://github.com/hasherezade/jsceal_datasets/tree/main/samples).
 
+Related research: [Breaking the Seal: Static Deobfuscation of JSCeal’s Compiled V8 Bytecode ](https://research.checkpoint.com/2026/breaking-the-seal-static-deobfuscation-of-jsceals-compiled-v8-bytecode/)
+
 # Demos - see it in action
 
 ## Demo 1: Deobfuscation before & after
